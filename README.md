@@ -105,14 +105,6 @@ Open-source packages I publish. Most useful / most used first — full list on [
 
 <table>
   <tr>
-    <td valign="top" width="50%">
-      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=arsamsarabi&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top languages" />
-    </td>
-    <td valign="top" width="50%">
-      <img src="https://github-stats-extended.vercel.app/api?username=arsamsarabi&amp;count_private=true&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub stats" />
-    </td>
-  </tr>
-  <tr>
     <td colspan="2" align="center">
       <img src="https://streak-stats.demolab.com?user=arsamsarabi&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub streak" />
     </td>
@@ -122,6 +114,14 @@ Open-source packages I publish. Most useful / most used first — full list on [
       <a href="https://github.com/ryo-ma/github-profile-trophy">
         <img src="https://trophy.ryglcloud.net/?username=arsamsarabi&amp;theme=tokyonight&amp;no-frame=true&amp;row=1&amp;column=7" alt="GitHub trophies" />
       </a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=arsamsarabi&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top languages" />
+    </td>
+    <td valign="top" width="50%">
+      <img src="https://github-stats-extended.vercel.app/api?username=arsamsarabi&amp;count_private=true&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub stats" />
     </td>
   </tr>
   <tr>
