@@ -22,6 +22,52 @@ Staff Software Engineer at [**ONI**](https://oni.bio) · based in Oxford, UK
 <br />
 <hr />
 
+## Featured projects
+
+Self-hostable apps and one poetry site I maintain. More at [arsam.dev](https://arsam.dev).
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://homa.day">
+        <img src="https://raw.githubusercontent.com/arsamsarabi/homa/main/docs/media/screenshots/week-light.webp" alt="Homa week view" />
+      </a>
+      <h3><a href="https://github.com/arsamsarabi/homa">Homa</a></h3>
+      <p>Self-hostable calendar with two-way CalDAV, Google and Microsoft sync, Jalali dates, English and Farsi.</p>
+      <p><a href="https://homa.day">homa.day</a> · <a href="https://github.com/arsamsarabi/homa">GitHub</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://linkdean.app">
+        <img src="https://raw.githubusercontent.com/arsamsarabi/linkdean/main/docs/media/screenshots/library-grid-light.webp" alt="Linkdean library" />
+      </a>
+      <h3><a href="https://github.com/arsamsarabi/linkdean">Linkdean</a></h3>
+      <p>Self-hostable bookmarks with folders, search, sharing and encrypted vaults.</p>
+      <p><a href="https://linkdean.app">linkdean.app</a> · <a href="https://github.com/arsamsarabi/linkdean">GitHub</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://tanoor.app">
+        <img src="https://raw.githubusercontent.com/arsamsarabi/tanoor/main/docs/media/screenshots/recipes-light.webp" alt="Tanoor recipe library" />
+      </a>
+      <h3><a href="https://github.com/arsamsarabi/tanoor">Tanoor</a></h3>
+      <p>Early-stage self-hostable recipe book. Accounts and a personal library are in; the UI is still rough.</p>
+      <p><a href="https://tanoor.app">tanoor.app</a> · <a href="https://github.com/arsamsarabi/tanoor">GitHub</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://ashare-mandegar.arsam.app">
+        <img src="https://raw.githubusercontent.com/arsamsarabi/ashare-mandegar/main/docs/media/screenshots/home-light.webp" alt="Ashare Mandegar home" />
+      </a>
+      <h3><a href="https://github.com/arsamsarabi/ashare-mandegar">Ashare Mandegar</a></h3>
+      <p>اشعار ماندگار — a Persian poetry site for reading lasting verses.</p>
+      <p><a href="https://ashare-mandegar.arsam.app">ashare-mandegar.arsam.app</a> · <a href="https://github.com/arsamsarabi/ashare-mandegar">GitHub</a></p>
+    </td>
+  </tr>
+</table>
+
+<br />
+<hr />
+
 ## Tools I use 💻
 
 <!-- TRIAL: skillicons wall — compare with shields below -->
