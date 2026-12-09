@@ -84,14 +84,12 @@ Self-hostable apps and one poetry site I maintain. More at [arsam.dev](https://a
 
 Open-source packages I publish. Most useful / most used first — full list on [npm](https://www.npmjs.com/~arsamsarabi) and [arsam.dev](https://arsam.dev).
 
-| Package | What it does |
-| --- | --- |
-| [**readable-http-codes**](https://www.npmjs.com/package/readable-http-codes)<br />[![downloads](https://img.shields.io/npm/dm/readable-http-codes?style=flat-square)](https://www.npmjs.com/package/readable-http-codes) | Zero-dependency readable HTTP status enums |
-| [**arsam**](https://www.npmjs.com/package/arsam)<br />[![downloads](https://img.shields.io/npm/dm/arsam?style=flat-square)](https://www.npmjs.com/package/arsam) | My portfolio as an interactive terminal CLI |
-| [**@arsams/grit**](https://www.npmjs.com/package/@arsams/grit)<br />[![downloads](https://img.shields.io/npm/dm/%40arsams%2Fgrit?style=flat-square)](https://www.npmjs.com/package/@arsams/grit) | Opinionated Git assistant — TUI and scriptable CLI |
-| [**@arsams/konami-codes-react**](https://www.npmjs.com/package/@arsams/konami-codes-react)<br />[![downloads](https://img.shields.io/npm/dm/%40arsams%2Fkonami-codes-react?style=flat-square)](https://www.npmjs.com/package/@arsams/konami-codes-react) | React hook for Konami-code callbacks |
-| [**@arsams/konami-codes**](https://www.npmjs.com/package/@arsams/konami-codes)<br />[![downloads](https://img.shields.io/npm/dm/%40arsams%2Fkonami-codes?style=flat-square)](https://www.npmjs.com/package/@arsams/konami-codes) | TypeScript Konami-code helper (framework-agnostic) |
-| [**fallguys-names**](https://www.npmjs.com/package/fallguys-names)<br />[![downloads](https://img.shields.io/npm/dm/fallguys-names?style=flat-square)](https://www.npmjs.com/package/fallguys-names) | Customizable what-three-words style name generator |
+- [**readable-http-codes**](https://www.npmjs.com/package/readable-http-codes) — zero-dependency readable HTTP status enums
+- [**arsam**](https://www.npmjs.com/package/arsam) — my portfolio as an interactive terminal CLI
+- [**@arsams/grit**](https://www.npmjs.com/package/@arsams/grit) — opinionated Git assistant (TUI + scriptable CLI)
+- [**@arsams/konami-codes-react**](https://www.npmjs.com/package/@arsams/konami-codes-react) — React hook for Konami-code callbacks
+- [**@arsams/konami-codes**](https://www.npmjs.com/package/@arsams/konami-codes) — TypeScript Konami-code helper (framework-agnostic)
+- [**fallguys-names**](https://www.npmjs.com/package/fallguys-names) — customizable what-three-words style name generator
 
 <br />
 <hr />
