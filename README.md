@@ -96,24 +96,7 @@ Open-source packages I publish. Most useful / most used first — full list on [
 
 ## Tools I use 💻
 
-<!-- TRIAL: skillicons wall — compare with shields below -->
-[![Skills](https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind,graphql,svelte,godot,rust,githubactions,git)](https://skillicons.dev)
-
-<!-- TRIAL: legacy shields — drop if skillicons wins -->
-![NextJs][nextjs]
-![React][react]
-![React Native][react-native]
-![Cypress Js][cypress]
-![Prettier][prettier]
-![Svelte][svelte]
-![Typescript][typescript]
-![Github Actions][gh-actions]
-![NodeJs][nodejs]
-![Tailwind CSS][tailwind]
-![GraphQL][graphql]
-![Git][git]
-![Rust][rust]
-![Godot][godot]
+[![Skills](https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,tailwind,rust,godot,githubactions)](https://skillicons.dev)
 
 <br />
 <hr />
@@ -179,25 +162,6 @@ Happy coding! 🎉
 [a-instagram]: https://instagram.com/arsamsarabi
 [a-codepen]: https://codepen.io/arsam
 
-<!-- Languages -->
-
-[typescript]: https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white
-[rust]: https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white
-[godot]: https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white
-
-<!-- Tools -->
-
-[react]: https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB
-[react-native]: https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB
-[nodejs]: https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white
-[nextjs]: https://img.shields.io/badge/next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white
-[tailwind]: https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white
-[graphql]: https://img.shields.io/badge/GraphQl-E10098?style=flat-square&logo=graphql&logoColor=white
-[svelte]: https://img.shields.io/badge/Svelte-4A4A55?style=flat-square&logo=svelte&logoColor=FF3E00
-[cypress]: https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white
-[gh-actions]: https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white
-[git]: https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white
-[prettier]: https://img.shields.io/badge/-Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=white
 [website-badge]: https://img.shields.io/badge/arsam.dev-111111?style=flat-square&logo=vercel&logoColor=white
 [linkedin]: https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white
 [instagram]: https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white
