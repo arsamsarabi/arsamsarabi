@@ -96,7 +96,7 @@ Open-source packages I publish. Most useful / most used first — full list on [
 
 ## Tools I use 💻
 
-[![Skills](https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,tailwind,rust,godot,githubactions)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind,graphql,svelte,rust,godot,docker,postgres,bun,vite,cypress,githubactions,git,vscode)](https://skillicons.dev)
 
 <br />
 <hr />
