@@ -94,34 +94,50 @@ Open-source packages I publish. Most useful / most used first — full list on [
 <br />
 <hr />
 
-## Tools I use 💻
+## Tools I use
 
 [![Skills](https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,tailwind,graphql,svelte,rust,godot,docker,postgres,bun,vite,cypress,githubactions,git,vscode)](https://skillicons.dev)
 
 <br />
 <hr />
 
-## GitHub Stats 📈
+## GitHub Stats
 
-<!-- TRIAL: classic stats cluster — host moved off paused github-readme-stats.vercel.app -->
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=arsamsarabi&layout=compact&theme=tokyonight&hide_border=true)
-
-![Arsam's GitHub stats](https://github-stats-extended.vercel.app/api?username=arsamsarabi&count_private=true&show_icons=true&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=arsamsarabi&theme=tokyonight&hide_border=true)
-
-<!-- TRIAL: trophy case — official vercel.app is DEPLOYMENT_DISABLED; volunteer mirror -->
-[![Trophy](https://trophy.ryglcloud.net/?username=arsamsarabi&theme=tokyonight&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-<!-- TRIAL: activity graph — official vercel.app is disabled; community fork host -->
-[![Activity graph](https://github-act-graph.rodriaum.com/graph?username=arsamsarabi&theme=tokyo-night&hide_border=true)](https://github.com/arsamsarabi)
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=arsamsarabi&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top languages" />
+    </td>
+    <td valign="top" width="50%">
+      <img src="https://github-stats-extended.vercel.app/api?username=arsamsarabi&amp;count_private=true&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub stats" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://streak-stats.demolab.com?user=arsamsarabi&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub streak" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/ryo-ma/github-profile-trophy">
+        <img src="https://trophy.ryglcloud.net/?username=arsamsarabi&amp;theme=tokyonight&amp;no-frame=true&amp;row=1&amp;column=7" alt="GitHub trophies" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/arsamsarabi">
+        <img src="https://github-act-graph.rodriaum.com/graph?username=arsamsarabi&amp;theme=tokyo-night&amp;hide_border=true" alt="Contribution graph" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br />
 <hr />
 
-## Contribution snake 🐍
+## Contribution snake
 
-<!-- TRIAL: snake — needs Actions → Generate contribution snake → Run workflow once; repo Settings → Actions → Read and write -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arsamsarabi/arsamsarabi/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arsamsarabi/arsamsarabi/output/github-contribution-grid-snake.svg" />
@@ -131,7 +147,7 @@ Open-source packages I publish. Most useful / most used first — full list on [
 <br />
 <hr />
 
-## Recent books 📚
+## Recent books
 
 <!-- GOODREADS-LIST:START -->
 - [Fundamentals of Software Architecture](https://www.goodreads.com/book/show/44144493-fundamentals-of-software-architecture) by Mark Richards, Neal Ford (⭐️⭐️⭐️⭐️4.26)
@@ -144,7 +160,7 @@ Open-source packages I publish. Most useful / most used first — full list on [
 <br />
 <hr />
 
-## Find me 💬
+## Find me
 
 [![Website][website-badge]][a-website]
 [![LinkedIn][linkedin]][a-linkedin]
