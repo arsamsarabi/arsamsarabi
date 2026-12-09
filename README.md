@@ -80,6 +80,22 @@ Self-hostable apps and one poetry site I maintain. More at [arsam.dev](https://a
 <br />
 <hr />
 
+## npm packages
+
+Open-source packages I publish. Most useful / most used first — full list on [npm](https://www.npmjs.com/~arsamsarabi) and [arsam.dev](https://arsam.dev).
+
+| Package | What it does |
+| --- | --- |
+| [**readable-http-codes**](https://www.npmjs.com/package/readable-http-codes) [![npm](https://img.shields.io/npm/dm/readable-http-codes?label=downloads&style=flat-square)](https://www.npmjs.com/package/readable-http-codes) | Zero-dependency readable HTTP status enums |
+| [**arsam**](https://www.npmjs.com/package/arsam) [![npm](https://img.shields.io/npm/dm/arsam?label=downloads&style=flat-square)](https://www.npmjs.com/package/arsam) | My portfolio as an interactive terminal CLI |
+| [**@arsams/grit**](https://www.npmjs.com/package/@arsams/grit) [![npm](https://img.shields.io/npm/dm/@arsams/grit?label=downloads&style=flat-square)](https://www.npmjs.com/package/@arsams/grit) | Opinionated Git assistant — TUI and scriptable CLI |
+| [**@arsams/konami-codes-react**](https://www.npmjs.com/package/@arsams/konami-codes-react) [![npm](https://img.shields.io/npm/dm/@arsams/konami-codes-react?label=downloads&style=flat-square)](https://www.npmjs.com/package/@arsams/konami-codes-react) | React hook for Konami-code callbacks |
+| [**@arsams/konami-codes**](https://www.npmjs.com/package/@arsams/konami-codes) [![npm](https://img.shields.io/npm/dm/@arsams/konami-codes?label=downloads&style=flat-square)](https://www.npmjs.com/package/@arsams/konami-codes) | TypeScript Konami-code helper (framework-agnostic) |
+| [**fallguys-names**](https://www.npmjs.com/package/fallguys-names) [![npm](https://img.shields.io/npm/dm/fallguys-names?label=downloads&style=flat-square)](https://www.npmjs.com/package/fallguys-names) | Customizable what-three-words style name generator |
+
+<br />
+<hr />
+
 ## Tools I use 💻
 
 <!-- TRIAL: skillicons wall — compare with shields below -->
