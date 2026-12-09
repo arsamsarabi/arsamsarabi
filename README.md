@@ -31,8 +31,8 @@ Self-hostable apps and one poetry site I maintain. More at [arsam.dev](https://a
     <td width="50%" valign="top">
       <a href="https://homa.day">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arsamsarabi/homa/main/docs/media/screenshots/week-dark.webp" />
-          <img src="https://raw.githubusercontent.com/arsamsarabi/homa/main/docs/media/screenshots/week-light.webp" alt="Homa week view" />
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arsamsarabi/homa/main/docs/media/screenshots/week-light.webp" />
+          <img src="https://raw.githubusercontent.com/arsamsarabi/homa/main/docs/media/screenshots/week-dark.webp" alt="Homa week view" />
         </picture>
       </a>
       <h3><a href="https://github.com/arsamsarabi/homa">Homa</a></h3>
@@ -42,8 +42,8 @@ Self-hostable apps and one poetry site I maintain. More at [arsam.dev](https://a
     <td width="50%" valign="top">
       <a href="https://linkdean.app">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arsamsarabi/linkdean/main/docs/media/screenshots/library-grid-dark.webp" />
-          <img src="https://raw.githubusercontent.com/arsamsarabi/linkdean/main/docs/media/screenshots/library-grid-light.webp" alt="Linkdean library" />
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arsamsarabi/linkdean/main/docs/media/screenshots/library-grid-light.webp" />
+          <img src="https://raw.githubusercontent.com/arsamsarabi/linkdean/main/docs/media/screenshots/library-grid-dark.webp" alt="Linkdean library" />
         </picture>
       </a>
       <h3><a href="https://github.com/arsamsarabi/linkdean">Linkdean</a></h3>
@@ -55,8 +55,8 @@ Self-hostable apps and one poetry site I maintain. More at [arsam.dev](https://a
     <td width="50%" valign="top">
       <a href="https://tanoor.app">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arsamsarabi/tanoor/main/docs/media/screenshots/recipes-dark.webp" />
-          <img src="https://raw.githubusercontent.com/arsamsarabi/tanoor/main/docs/media/screenshots/recipes-light.webp" alt="Tanoor recipe library" />
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arsamsarabi/tanoor/main/docs/media/screenshots/recipes-light.webp" />
+          <img src="https://raw.githubusercontent.com/arsamsarabi/tanoor/main/docs/media/screenshots/recipes-dark.webp" alt="Tanoor recipe library" />
         </picture>
       </a>
       <h3><a href="https://github.com/arsamsarabi/tanoor">Tanoor</a></h3>
@@ -66,8 +66,8 @@ Self-hostable apps and one poetry site I maintain. More at [arsam.dev](https://a
     <td width="50%" valign="top">
       <a href="https://ashare-mandegar.arsam.app">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arsamsarabi/arsamsarabi/main/assets/images/ashare-mandegar-home-dark.webp" />
-          <img src="https://raw.githubusercontent.com/arsamsarabi/arsamsarabi/main/assets/images/ashare-mandegar-home-light.webp" alt="Ashare Mandegar home" />
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arsamsarabi/arsamsarabi/main/assets/images/ashare-mandegar-home-light.webp" />
+          <img src="https://raw.githubusercontent.com/arsamsarabi/arsamsarabi/main/assets/images/ashare-mandegar-home-dark.webp" alt="Ashare Mandegar home" />
         </picture>
       </a>
       <h3><a href="https://github.com/arsamsarabi/ashare-mandegar">Ashare Mandegar</a></h3>
