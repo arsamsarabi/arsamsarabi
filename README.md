@@ -56,7 +56,7 @@ Self-hostable apps and one poetry site I maintain. More at [arsam.dev](https://a
     </td>
     <td width="50%" valign="top">
       <a href="https://ashare-mandegar.arsam.app">
-        <img src="https://raw.githubusercontent.com/arsamsarabi/ashare-mandegar/main/docs/media/screenshots/home-light.webp" alt="Ashare Mandegar home" />
+        <img src="https://raw.githubusercontent.com/arsamsarabi/arsamsarabi/main/assets/images/ashare-mandegar-home-light.webp" alt="Ashare Mandegar home" />
       </a>
       <h3><a href="https://github.com/arsamsarabi/ashare-mandegar">Ashare Mandegar</a></h3>
       <p>اشعار ماندگار — a Persian poetry site for reading lasting verses.</p>
