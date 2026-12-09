@@ -30,7 +30,10 @@ Self-hostable apps and one poetry site I maintain. More at [arsam.dev](https://a
   <tr>
     <td width="50%" valign="top">
       <a href="https://homa.day">
-        <img src="https://raw.githubusercontent.com/arsamsarabi/homa/main/docs/media/screenshots/week-light.webp" alt="Homa week view" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arsamsarabi/homa/main/docs/media/screenshots/week-dark.webp" />
+          <img src="https://raw.githubusercontent.com/arsamsarabi/homa/main/docs/media/screenshots/week-light.webp" alt="Homa week view" />
+        </picture>
       </a>
       <h3><a href="https://github.com/arsamsarabi/homa">Homa</a></h3>
       <p>Self-hostable calendar with two-way CalDAV, Google and Microsoft sync, Jalali dates, English and Farsi.</p>
@@ -38,7 +41,10 @@ Self-hostable apps and one poetry site I maintain. More at [arsam.dev](https://a
     </td>
     <td width="50%" valign="top">
       <a href="https://linkdean.app">
-        <img src="https://raw.githubusercontent.com/arsamsarabi/linkdean/main/docs/media/screenshots/library-grid-light.webp" alt="Linkdean library" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arsamsarabi/linkdean/main/docs/media/screenshots/library-grid-dark.webp" />
+          <img src="https://raw.githubusercontent.com/arsamsarabi/linkdean/main/docs/media/screenshots/library-grid-light.webp" alt="Linkdean library" />
+        </picture>
       </a>
       <h3><a href="https://github.com/arsamsarabi/linkdean">Linkdean</a></h3>
       <p>Self-hostable bookmarks with folders, search, sharing and encrypted vaults.</p>
@@ -48,7 +54,10 @@ Self-hostable apps and one poetry site I maintain. More at [arsam.dev](https://a
   <tr>
     <td width="50%" valign="top">
       <a href="https://tanoor.app">
-        <img src="https://raw.githubusercontent.com/arsamsarabi/tanoor/main/docs/media/screenshots/recipes-light.webp" alt="Tanoor recipe library" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arsamsarabi/tanoor/main/docs/media/screenshots/recipes-dark.webp" />
+          <img src="https://raw.githubusercontent.com/arsamsarabi/tanoor/main/docs/media/screenshots/recipes-light.webp" alt="Tanoor recipe library" />
+        </picture>
       </a>
       <h3><a href="https://github.com/arsamsarabi/tanoor">Tanoor</a></h3>
       <p>Early-stage self-hostable recipe book. Accounts and a personal library are in; the UI is still rough.</p>
@@ -56,7 +65,10 @@ Self-hostable apps and one poetry site I maintain. More at [arsam.dev](https://a
     </td>
     <td width="50%" valign="top">
       <a href="https://ashare-mandegar.arsam.app">
-        <img src="https://raw.githubusercontent.com/arsamsarabi/arsamsarabi/main/assets/images/ashare-mandegar-home-light.webp" alt="Ashare Mandegar home" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arsamsarabi/arsamsarabi/main/assets/images/ashare-mandegar-home-dark.webp" />
+          <img src="https://raw.githubusercontent.com/arsamsarabi/arsamsarabi/main/assets/images/ashare-mandegar-home-light.webp" alt="Ashare Mandegar home" />
+        </picture>
       </a>
       <h3><a href="https://github.com/arsamsarabi/ashare-mandegar">Ashare Mandegar</a></h3>
       <p>اشعار ماندگار — a Persian poetry site for reading lasting verses.</p>
